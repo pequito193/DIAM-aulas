@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Tech Innovators",
+    "imagem": "bluelight.jpg",
+    "descricao": "Uma empresa focada em inteligência artificial e robótica revolucionária.",
+    "dataHora": "10/Jul às 14:00"
+  },
+  {
+    "nome": "Future Web",
+    "imagem": "tech-background.jpg",
+    "descricao": "Especialistas em desenvolvimento web do futuro e arquiteturas modernas.",
+    "dataHora": "11/Jul às 16:30"
+  },
+  {
+    "nome": "Cyber Security Pro",
+    "imagem": "pexels.jpg",
+    "descricao": "Consultoria avançada em segurança digital e proteção de dados.",
+    "dataHora": "12/Jul às 19:00"
+  }
+]
