@@ -1,19 +1,27 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 function SurveyForm() {
     const [selectedOption, setSelectedOption] = useState('');
+    const navigate = useNavigate();
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
         if (selectedOption) {
-            alert(`Obrigado pela resposta! A tua empresa favorita é: ${selectedOption}`);
+            // 1. Guardar resultados acumulados na Local Storage
+            const savedResults = JSON.parse(localStorage.getItem('surveyResults') || '{}');
+            savedResults[selectedOption] = (savedResults[selectedOption] || 0) + 1;
+            localStorage.setItem('surveyResults', JSON.stringify(savedResults));
+
+            // 2. Navegar para a página de resultados passando a opção
+            navigate('/resultados', { state: { resposta: selectedOption } });
         } else {
             alert('Por favor, seleciona uma opção antes de submeter.');
         }
     };
 
     return (
-        <article>
+        <article className='centered'>
             <h3>Inquérito de Satisfação</h3>
             <form onSubmit={handleSubmit}>
                 <fieldset style={{ border: '1px solid #ccc', borderRadius: '4px', padding: '15px' }}>

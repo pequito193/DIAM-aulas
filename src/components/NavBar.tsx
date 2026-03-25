@@ -1,10 +1,14 @@
+import { Link } from 'react-router-dom';
+
 function NavBar() {
     return (
         <nav>
             <ul>
-                <li><a href="/">Início</a></li>
-                <li><a href="/form">Candidatura a Voluntário</a></li>
-                <li><a href="/bilhetes">Comprar Bilhetes</a></li>
+                <li><Link to="/">Início</Link></li>
+                <li><Link to="/galeria">Galeria</Link></li>
+                <li><Link to="/inquerito">Inquérito</Link></li>
+                <li><Link to="/form">Candidatura a Voluntário</Link></li>
+                <li><Link to="/bilhetes">Comprar Bilhetes</Link></li>
             </ul>
         </nav>
     );

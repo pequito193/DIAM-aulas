@@ -13,7 +13,6 @@ function Header() {
                 <h2>Grande Festival de Tecnologia 2026</h2>
                 <p>O maior evento tecnológico do ano</p>
             </section>
-            <NavBar />
         </header>
     );
 }
